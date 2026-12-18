@@ -11,6 +11,8 @@ Install IIS role (Web Server)
 
 Test the Webserver hosted on the VM using the browser (Make sure port (HTTP 80) and (RDP 3389) are enabled on the firewall)
 
+[My Project](IaaS-Project.md)
+
 <h2>Create a Virtual Network</h2>
 Create a virual network for 2 sites
 
@@ -21,6 +23,8 @@ Use 10.0.1.0/24 for Site 1    10.0.2.0/24 for Site 2
 Create 2 virtual machines and associate one of the machines to different subnets
 
 Test the connection(Not recommended disable firewall when test) , alternatively you can allow icmp protocol  on the firware
+
+[My Project](Virtual-Network.md)
 
 <h2>Platform as a Service(PaaS)</h2>
 
