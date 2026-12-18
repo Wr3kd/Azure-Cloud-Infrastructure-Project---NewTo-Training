@@ -38,6 +38,8 @@ Modify web page using Azure powershell builtin (modify wwwroot and edit the page
 
 Test the web page on the browser.
 
+[My Project](PaaS.md)
+
 <h2>Storage Accounts</h2>
 
 Create Storage account – Container(Blobs and Files)
@@ -47,6 +49,8 @@ Upload files to your blob storage
 Connect and test
 
 Monitor Storage Account(Insights)
+
+[My Project](Storage-accounts.md)
 
 <h2>Azure SQL(Structured Query Language)</h2>
 
@@ -60,6 +64,8 @@ Create Azure SQL
 
 Test the database
 
+[My Project](Azure-SQL.md)
+
 <h2>Implementing an Azure IoT Hub</h2>
 
 Task 1: Create  an IoT Hub  
@@ -70,6 +76,8 @@ Task 3: Test the device using the Raspberry Pi Simulator Or Central IoT Applicat
 
   Download IoT plug and play app (Playstore or App store) to connect network device to IoT for management.
   
-  AutoPi– Is a platform designed to connect your network devices or a car to the cloud. It collects data of your device and send it to the cloud.
-  
+  AutoPi– Is a platform designed to connect your network devices or a car to the cloud. It collects data of your device and send it to the cloud. 
   For a car (Speed, Engine health , fuel effiency …and more)
+
+[My Project](IoT-Hub.md)
+<br>
