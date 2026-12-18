@@ -13,7 +13,7 @@ Search for windows server 2016
 Select size and add passwords
 ![Photo](IaaS/05-select-size-and-add-passwords.png)
 
-Enable http 80 and tdp 3389
+Enable http 80 and TCP 3389
 ![Photo](IaaS/06-enable-http-80-and-tdp-3389.png)
 
 Change disk to standard SSD
@@ -64,5 +64,5 @@ Enable rdp and http using powershell
 Copy server's public IP
 ![Photo](IaaS/22-copy-server's-public-IP.png)
 
-Paste server address in web brower
+Paste server address in web browser
 ![Photo](IaaS/23-paste-server-address-in-web-brower.png)
